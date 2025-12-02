@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body {
+    @apply bg-burger-yellow font-body;
+}
+
+/* small utility to emulate paper texture (subtle) */
+.paper {
+    background-image: linear-gradient(transparent 0%, rgba(255,255,255,0.02) 50%);
+}
+
+/* card look */
+.card-shadow {
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
